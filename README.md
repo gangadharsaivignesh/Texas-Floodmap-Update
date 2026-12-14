@@ -22,8 +22,8 @@ The presented slides are in [`presentation/`](presentation/). Every number on th
 
 | Source | What | Link |
 |---|---|---|
-| FIMA NFIP Redacted Claims v3 | Every NFIP claim; pulled for Texas (394,204 rows, 1978–2026, 84 columns) | https://www.fema.gov/openfema-data-page/fima-nfip-redacted-claims-v2 (data set page; API v3) |
-| FIMA NFIP Redacted Policies v3 | Every NFIP policy; pulled for Texas (11.6 million rows, 2009–2026) | https://www.fema.gov/openfema-data-page/fima-nfip-redacted-policies-v2 (data set page; API v3) |
+| FIMA NFIP Redacted Claims v3 | Every NFIP claim; pulled for Texas (394,204 rows, 1978–2026, 84 columns) | API: https://www.fema.gov/api/open/v3/NfipClaims |
+| FIMA NFIP Redacted Policies v3 | Every NFIP policy; pulled for Texas (11.6 million rows, 2009–2026) | API: https://www.fema.gov/api/open/v3/NfipPolicies |
 
 **How Texas was separated from the national files.** Both datasets cover every NFIP claim and policy in the United States. Texas was pulled at the source: the OpenFEMA API was asked only for Texas rows (`$filter=state eq 'TX'` on claims, `propertyState eq 'TX'` on policies), paging 10,000 rows per request, giving `tx_claims.csv` and `tx_policies.csv`. Everything after that (years, zones, counties) is filtered locally in `src/flood_analysis.py`; Texas county FIPS codes all start with 48.
 

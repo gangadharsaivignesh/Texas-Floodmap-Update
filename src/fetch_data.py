@@ -5,8 +5,8 @@ Download the two OpenFEMA files for Texas (no API key needed).
     python src/fetch_data.py --only claims
 
 Sources (version 3; version 2 of the claims endpoint returned 0 rows for this project):
-  FIMA NFIP Redacted Claims v3   https://www.fema.gov/api/open/v3/FimaNfipClaims
-  FIMA NFIP Redacted Policies v3 https://www.fema.gov/api/open/v3/FimaNfipPolicies
+  FIMA NFIP Redacted Claims v3   https://www.fema.gov/api/open/v3/NfipClaims
+  FIMA NFIP Redacted Policies v3 https://www.fema.gov/api/open/v3/NfipPolicies
 The API returns at most 10,000 rows a call, so the script pages with $skip. Texas claims are
 about 394,000 rows (a few minutes); Texas policies are about 11.6 million rows (expect a few
 hours; the script resumes from the last full page if it is interrupted).
@@ -19,8 +19,8 @@ import urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://www.fema.gov/api/open/v3/"
 DATASETS = {
-    "claims": dict(endpoint="FimaNfipClaims", state_field="state", out="tx_claims.csv", select=None),
-    "policies": dict(endpoint="FimaNfipPolicies", state_field="propertyState", out="tx_policies.csv",
+    "claims": dict(endpoint="NfipClaims", state_field="state", out="tx_claims.csv", select=None),
+    "policies": dict(endpoint="NfipPolicies", state_field="propertyState", out="tx_policies.csv",
                      select="id,policyEffectiveDate,policyTerminationDate,ratedFloodZone,floodZoneCurrent,"
                             "policyCount,censusGeoid,nfipRatedCommunityNumber"),
 }

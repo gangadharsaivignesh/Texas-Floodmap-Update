@@ -1,0 +1,12 @@
+# core (src/fetch_data.py, src/flood_analysis.py)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+statsmodels>=0.14
+matplotlib>=3.7
+# county map (optional: python src/flood_analysis.py --no-map skips it)
+geopandas>=0.14
+# Bayesian mixed model (optional: src/mixed_model.py)
+bambi>=0.13
+pymc>=5.10
+arviz>=0.17

@@ -1,0 +1,9 @@
+# raw OpenFEMA pulls: public but large (claims ~0.4M rows, policies ~11.6M rows); get them with src/fetch_data.py
+data/
+# rebuilt by src/flood_analysis.py
+results/rollup_county_year_zone.csv
+results/rollup_county_zone_robustness.csv
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store

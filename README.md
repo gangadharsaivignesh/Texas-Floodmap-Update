@@ -85,6 +85,12 @@ Both are public and need no key. API version 2 returned 0 rows for this pull, so
 | Mixed model ranks (all / no 2017 / 2018–25) | Willacy 1/1/1, Cameron 5/5/3, Randall 4/4/5 | 6, A1 |
 | 2025 | Cameron filed 1,044 of Texas's 1,757 outside-zone claims | A3 |
 
+![Claims per 1,000 insured homes outside vs inside the high-risk zone, by tier](presented_results/figures/Wk8_chart_three_tiers.png)
+*Deck slide 4. Outside-zone homes file 3.7× the inside rate in the three update-first counties, 1.4× in the four watch counties, and 0.5× in the rest of Texas.*
+
+![County map of shrunk outside/inside claim-rate ratios, Texas 2009–2025](presented_results/figures/Wk8_county_map_notitle.png)
+*Deck slide 7. Red: outside homes file more often than inside. Blue: the zone works. Hatched: not enough data. Outlined: the seven counties tested hardest.*
+
 Slides round to one decimal (2,423 / 215,416 = 11.248 shows as 11.2; 436 / 143,119 = 3.046 as 3.0; 3.69 as 3.7×). The numbers above are from Sai's runs on the full files; the record of those runs is in [`presented_results/`](presented_results/).
 
 ## 6. How to run

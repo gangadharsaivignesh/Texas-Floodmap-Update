@@ -37,7 +37,7 @@ Both are public and need no key. API version 2 returned 0 rows for this pull, so
 1. **No map dates.** Neither file says when a county's flood map was last redrawn. If FEMA already redrew one of the three counties, the result describes the old map and that county comes off the list. TWDB holds those dates (next step on slide 10).
 2. **Insured homes only.** Uninsured homes never appear. Outside-zone homes that choose to insure may be the riskier ones (selection). That would happen in every county, though, and in the rest of Texas outside homes still file half as often, so it cannot by itself explain three counties going the other way.
 3. **Storms dominate.** Hurricane Harvey (2017) is 56% of 2009–2025 claims. Every headline is also shown without 2017 and on 2018–2025 alone.
-4. **No policy end dates in the pull.** `policyTerminationDate` is not in the policy file, so the policy-year split check uses the term length (weaker check, reported as such).
+4. **No policy end dates in the pull used for the deck.** `policyTerminationDate` was not among the columns in that policy file, so the presented policy-year split check uses the term length (weaker check, reported as such). The API does carry `policyTerminationDate`, and `src/fetch_data.py` requests it, so a fresh pull runs the split on real end dates; that check may then differ slightly from the presented one.
 5. **Shows where, not why.** Terrain, drainage or new building could each explain a county; the data can't say which.
 
 ## 3. Preparation decisions and what each one costs

@@ -117,6 +117,7 @@ src/
   flood_analysis.py        the whole analysis, steps 1-11, one script (the "updated code file")
   mixed_model.py           optional Bambi negative binomial mixed model (ranking check)
 presentation/              the final deck as presented (11 Dec 2026)
+figures/                   charts drawn by src/flood_analysis.py on the full data (13 Dec 2026 run): same values as the deck charts
 presented_results/         outputs of Sai's full-data runs that the deck quotes (CSVs, key numbers, figures)
 archive/                   the weekly working notebook and weekly scripts (history; superseded by src/)
 ```

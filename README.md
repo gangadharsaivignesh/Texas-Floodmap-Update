@@ -99,11 +99,12 @@ Slides round to one decimal (2,423 / 215,416 = 11.248 shows as 11.2; 436 / 143,1
 pip install -r requirements.txt          # geopandas and bambi/pymc are optional
 python src/fetch_data.py                 # ~394k claims (minutes) + ~11.6M policies (hours; resumes if stopped)
 python src/flood_analysis.py             # all results, figures and results/deck_check.md (one pass over the policy file; use python3 on a Mac)
-python src/mixed_model.py                # optional: Bayesian mixed model, a few minutes per window
+python src/mixed_model.py                # optional: Bayesian mixed model, a few minutes per window (needs Python 3.10+ for current PyMC)
 ```
 
 - The first run builds `results/rollup_county_year_zone.csv` from the 11.6M policy rows and caches it; later runs take about a minute. `--rebuild` forces a fresh pass, `--no-map` skips the county map.
 - The bootstrap uses a fixed seed (696), so a re-run on the same files gives the same ranges.
+- The mixed model was not re-run for the final check (PyMC would not install on the Python 3.9 used for the 13 Dec run); its presented results are the Week 7 runs saved in `presented_results/wk7_county_ratios_mixed_*.csv`.
 - `results/deck_check.md` lists every number on the slides next to the value the run just computed. The committed copy is from the full-data run on 13 Dec 2026 (all match). On a laptop the full run took a few minutes.
 
 ### Repository layout
